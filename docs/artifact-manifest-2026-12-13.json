@@ -1,0 +1,43 @@
+{
+  "schema": "nous.energy.artifact-catalog.v1",
+  "as_of": "2026-12-13 America/Detroit",
+  "repository": "nousentllc/From-Compliance-to-Value-TP-007-",
+  "default_branch_commit_before_reconciliation": "99ef3bffb7f89ae165a932d7482225ecf326abb1",
+  "scope": "PDF, TeX, DOC/DOCX and bibliography inventory; explicitly named branch variants. Not a whole-repository mirror or proof replay.",
+  "main_artifacts": [
+    {
+      "path": "From Compliance to Value.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "002dac4a38849f4be2f9ac7e09c4518ba2028a70",
+      "size": 86418,
+      "url": "https://api.github.com/repos/nousentllc/From-Compliance-to-Value-TP-007-/git/blobs/002dac4a38849f4be2f9ac7e09c4518ba2028a70",
+      "ref": "99ef3bffb7f89ae165a932d7482225ecf326abb1",
+      "branch": "main"
+    }
+  ],
+  "additional_unique_branch_artifacts": [],
+  "new_preserved_artifacts": [
+    {
+      "path": "From Compliance to Value.pdf",
+      "local_path": "/tmp/reconcile-energy/changes/From-Compliance-to-Value-TP-007-/From Compliance to Value.pdf",
+      "bytes": 200743,
+      "sha256": "e24a043aee60726ae51c5467ebebcc9136c7bd660bc935b0e5cf59d43f134a6d",
+      "git_blob_sha1": "743cab75192b5c92ae6f94d4ef53ed1fbd49dc57",
+      "provenance": {
+        "kind": "compiled_unchanged_public_source",
+        "source_path": "From Compliance to Value.tex",
+        "source_commit": "99ef3bffb7f89ae165a932d7482225ecf326abb1",
+        "source_git_blob_sha1": "002dac4a38849f4be2f9ac7e09c4518ba2028a70",
+        "compiler": "pdfTeX 3.141592653-2.6-1.40.26, TeX Live 2025/dev/Debian",
+        "source_modified": false,
+        "pages": 37,
+        "first_last_page_rendered": true,
+        "extracted_text_characters": 74163,
+        "scope": "Compilation and byte preservation only; no scientific, citation, or journal-readiness validation."
+      }
+    }
+  ],
+  "compilation_gaps": [],
+  "historical_rule": "Preservation is not endorsement or supersession. Private drafts retain their original privacy."
+}

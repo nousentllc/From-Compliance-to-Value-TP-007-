@@ -1,0 +1,31 @@
+{
+  "kind": "compiled_unchanged_public_source",
+  "source_path": "From Compliance to Value.tex",
+  "source_commit": "99ef3bffb7f89ae165a932d7482225ecf326abb1",
+  "source_git_blob_sha1": "002dac4a38849f4be2f9ac7e09c4518ba2028a70",
+  "compiler": "pdfTeX 3.141592653-2.6-1.40.26, TeX Live 2025/dev/Debian",
+  "source_modified": false,
+  "pages": 37,
+  "first_last_page_rendered": true,
+  "extracted_text_characters": 74163,
+  "scope": "Compilation and byte preservation only; no scientific, citation, or journal-readiness validation.",
+  "bytes": 200743,
+  "sha256": "e24a043aee60726ae51c5467ebebcc9136c7bd660bc935b0e5cf59d43f134a6d",
+  "git_blob_sha1": "743cab75192b5c92ae6f94d4ef53ed1fbd49dc57",
+  "command": [
+    "latexmk",
+    "-g",
+    "-norc",
+    "-pdf",
+    "-interaction=nonstopmode",
+    "-halt-on-error",
+    "-file-line-error",
+    "-outdir=/tmp/reconcile-energy/public/From-Compliance-to-Value-TP-007-/build-a12cc2bf",
+    "-e",
+    "$pdflatex = 'pdflatex -no-shell-escape %O %S';",
+    "From Compliance to Value.tex"
+  ],
+  "exit_code": 0,
+  "undefined_reference_warning": false,
+  "environment_note": "Used existing installed TeX files with a task-local complete font map; no source edits."
+}

@@ -1,5 +1,12 @@
 # From Compliance to Value: Monetized Reliability Risk (TP-007)
 
+## Manuscripts and preservation · December 13, 2026
+
+[Manuscript and PDF catalog](docs/ARTIFACT_CATALOG.md) · [File identities and compilation gaps](docs/artifact-manifest-2026-12-13.json).
+
+Compiled from the unchanged public TeX: [PDF](<From Compliance to Value.pdf>). [Compilation receipt](docs/compilation-2026-12-13.json). This is an archived rendering of the source, with no new scientific or journal-readiness claim.
+
+
 **Authors:** Justin Candler & Uriel (Nous Enterprises LLC)  
 **Date:** October 2025  
 **Series:** Unified Energy Valuation Framework (UEVF), Technical Paper 007  
