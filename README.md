@@ -1,5 +1,33 @@
 # From Compliance to Value: Monetized Reliability Risk (TP-007)
 
+## Research guide
+
+Reviewed 23 December 2026 · [Source revision b667a54e3](https://github.com/nousentllc/From-Compliance-to-Value-TP-007-/tree/b667a54e3923bb8eebe4562d7bdc8bac5a6f14b6)
+
+### Manuscript and publication
+
+[From Compliance to Value · TP-007](From%20Compliance%20to%20Value.pdf) · [TeX](From%20Compliance%20to%20Value.tex). The [build receipt](docs/compilation-2026-12-13.json) documents the archived rendering.
+
+### Findings and implications
+
+The economic reserve comparison weighs incremental capacity cost against the reduction in expected outage cost. Different outage valuations can change that balance.
+
+### Verification and Lean coverage
+
+The regional comparisons and reserve-margin sensitivities depend on the stated baseline. This repository contains no Lean proof files.
+
+### Negative results and counterexamples
+
+A compliance threshold alone cannot identify the least-cost reserve margin.
+
+### Open questions
+
+How stable is the preferred margin under alternative shortage costs and regional baselines?
+
+### Versions and reproduction
+
+Align regional risk definitions before repeating the reserve-margin sensitivity to the value of lost load. [Source inventory](docs/ARTIFACT_CATALOG.md)
+
 ## Manuscripts and preservation · December 13, 2026
 
 [Manuscript and PDF catalog](docs/ARTIFACT_CATALOG.md) · [File identities and compilation gaps](docs/artifact-manifest-2026-12-13.json).
@@ -32,18 +60,8 @@ Standard models assume independent generator outages. We introduce a **Correlate
 ### 3. The AI / Large Load Denominator (Appendix C)
 We derive the **Reliability Incidence Share (RIS)** for Hyperscale Data Centers. Unlike residential load ($LF \approx 0.45$), high-load-factor AI clusters ($LF \approx 0.95$) dilute reserve margins across all 8,760 hours, requiring a strictly higher "Reliability Adder" to remain revenue neutral to the system.
 
-## 📂 Repository Contents
+## The UEVF technical series
 
-* **`From_Compliance_to_Value.tex`**: The primary source code for the technical report.
-* **`references.bib`**: Curated bibliography of FERC orders, NREL studies, and UEVF technical series.
-* **`figures/`**: Placeholder directory for reliability surface plots (EUE vs. Capacity).
-* **`appendices/`**:
-    * `Appendix_A_Two_Bus_Derivation.tex`: Mathematical proof of endogenous deliverability.
-    * `Appendix_B_Dunkelflaute.tex`: Fuel-correlation adjustments.
-    * `Appendix_C_Large_Load.tex`: AI/Data Center reliability incidence formulas.
-
-## 🛠️ Compilation
-The UEVF Technical Series
 This report serves as the mathematical foundation for the broader Unified Energy Valuation Framework:
 
 TP-005: LOLE to Monetized Risk (Policy Governance)
